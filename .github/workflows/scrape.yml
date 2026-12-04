@@ -25,6 +25,7 @@ jobs:
       - run: python scrape.py
         env:
           SCRAPE_FULL: ${{ inputs.full && '1' || '' }}
+          START_DATE: "03/01/2021 00:00:00"
       - name: Commit updated data
         run: |
           git config user.name "senate-scraper[bot]"
